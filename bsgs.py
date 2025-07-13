@@ -66,11 +66,11 @@ def bsgs_search(target_address, start_key, end_key, step_size):
 # Example usage
 if __name__ == "__main__":
     # Define the target address
-    target_address = "1BY8GQbnueYofwSuFAT3USAhGjPrkxDdW9"  # Target Bitcoin address
+    target_address = "1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU"  # Target Bitcoin address
 
     # Define the search range
-    start_key = int("40000000000000000", 16)  # Starting key in hex
-    end_key = int("7ffffffffffffffff", 16)    # End key in hex
+    start_key = int("400000000000000000", 16)  # Starting key in hex
+    end_key = int("7fffffffffffffffff", 16)    # End key in hex
     step_size = 1000000  # Step size (can be adjusted based on memory and resources)
 
     # Run the BSGS search
